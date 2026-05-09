@@ -1,0 +1,237 @@
+$date
+	Sat May 09 04:39:09 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_mod7_updown_jk $end
+$var reg 1 ! CP $end
+$upscope $end
+$scope module tb_mod7_updown_jk $end
+$var reg 1 " CLR $end
+$upscope $end
+$scope module tb_mod7_updown_jk $end
+$var reg 1 # SET $end
+$upscope $end
+$scope module tb_mod7_updown_jk $end
+$var reg 1 $ M $end
+$upscope $end
+$scope module tb_mod7_updown_jk $end
+$var wire 3 % count [2:0] $end
+$upscope $end
+$scope module tb_mod7_updown_jk $end
+$var wire 7 & seg [6:0] $end
+$upscope $end
+$scope module tb_mod7_updown_jk $end
+$scope module uut $end
+$var wire 1 ' Q2 $end
+$upscope $end
+$upscope $end
+$scope module tb_mod7_updown_jk $end
+$scope module uut $end
+$var wire 1 ( Q1 $end
+$upscope $end
+$upscope $end
+$scope module tb_mod7_updown_jk $end
+$scope module uut $end
+$var wire 1 ) Q0 $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0)
+0(
+0'
+b1111110 &
+b0 %
+1$
+1#
+0"
+0!
+$end
+#10
+1!
+#20
+0!
+#25
+1"
+#30
+1!
+#40
+b110000 &
+b1 %
+1)
+0!
+#50
+1!
+#60
+b1101101 &
+0)
+b10 %
+1(
+0!
+#70
+1!
+#80
+b1111001 &
+b11 %
+1)
+0!
+#90
+1!
+#100
+b110011 &
+0)
+0(
+b100 %
+1'
+0!
+#110
+1!
+#120
+b1011011 &
+b101 %
+1)
+0!
+#130
+1!
+#140
+b1011111 &
+0)
+b110 %
+1(
+0!
+#150
+1!
+#160
+b1111110 &
+0'
+b0 %
+0(
+0!
+#170
+1!
+#180
+b110000 &
+b1 %
+1)
+0!
+#185
+0$
+#190
+1!
+#200
+b1111110 &
+b0 %
+0)
+0!
+#210
+1!
+#220
+b1011111 &
+1(
+b110 %
+1'
+0!
+#230
+1!
+#240
+b1011011 &
+0(
+b101 %
+1)
+0!
+#250
+1!
+#260
+b110011 &
+b100 %
+0)
+0!
+#270
+1!
+#280
+b1111001 &
+0'
+1(
+b11 %
+1)
+0!
+#290
+1!
+#300
+b1101101 &
+b10 %
+0)
+0!
+#310
+1!
+#320
+b110000 &
+0(
+b1 %
+1)
+0!
+#330
+1!
+#340
+b1111110 &
+b0 %
+0)
+0!
+#345
+1$
+#350
+1!
+#360
+b110000 &
+b1 %
+1)
+0!
+#370
+1!
+#380
+b1101101 &
+0)
+b10 %
+1(
+0!
+#390
+1!
+#400
+b1111001 &
+b11 %
+1)
+0!
+#410
+1!
+#420
+b110011 &
+0)
+0(
+b100 %
+1'
+0!
+#430
+1!
+#440
+b1011011 &
+b101 %
+1)
+0!
+#450
+1!
+#460
+b1011111 &
+0)
+b110 %
+1(
+0!
+#465
